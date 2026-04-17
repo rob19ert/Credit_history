@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'DigitalPixel';
+  src: url('./assets/font/DigitalPixelV124-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  font-family: 'DigitalPixel', 'Tahoma', sans-serif;
+  -webkit-font-smoothing: none;
+  overflow: hidden;
+}
+
+.win2k-window {
+  background-color: #d4d0c8;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  box-shadow: inset 1px 1px #dfdfdf, inset -1px -1px #808080;
+  display: flex;
+  flex-direction: column;
+}
+
+.win2k-titlebar {
+  background: linear-gradient(90deg, #0a246a, #a6caf0);
+  color: white;
+  padding: 2px 4px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+}
+
+.win2k-titlebar-text {
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.win2k-titlebar-buttons {
+  display: flex;
+  gap: 2px;
+}
+
+.win2k-btn {
+  background-color: #d4d0c8;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  padding: 1px 6px;
+  font-size: 12px;
+  color: black;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  font-family: 'Tahoma', sans-serif;
+  font-weight: bold;
+}
+
+.win2k-btn:active {
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  padding: 2px 5px 0px 7px;
+}
+
+.win2k-panel {
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  background-color: #ffffff;
+  padding: 4px;
+}
+
+.win2k-button {
+  background-color: #d4d0c8;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  padding: 4px 12px;
+  cursor: pointer;
+  color: black;
+  font-family: 'DigitalPixel', 'Tahoma', sans-serif;
+  font-size: 16px;
+}
+
+.win2k-button:active {
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  padding: 5px 11px 3px 13px;
+}
+
+.teal-border {
+  border: 4px solid #008080;
+  padding: 24px;
+  background-color: #d4d0c8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.win2k-taskbar {
+  background-color: #d4d0c8;
+  border-top: 2px solid #ffffff;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  z-index: 50;
+}
+
+.win2k-start-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: bold;
+  font-style: italic;
+  padding: 2px 6px;
+}
+
+.win2k-taskbar-item {
+  margin-left: 4px;
+  padding: 2px 8px;
+  min-width: 120px;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.win2k-taskbar-item.active {
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  background-color: #c0c0c0;
+}
+
+.desktop-icon {
+  width: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 4px;
+  text-align: center;
+  margin: 10px;
+}
+
+.desktop-icon:hover, .desktop-icon.selected {
+  background-color: rgba(0, 0, 128, 0.5);
+}
+
+.desktop-icon span {
+  color: white;
+  text-shadow: 1px 1px 1px black;
+  font-size: 12px;
+  font-family: 'Tahoma', sans-serif;
+}
+
+.maximized-window {
+  transform: none !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: calc(100% - 30px) !important;
+}

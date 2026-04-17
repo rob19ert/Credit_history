@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+backend/.env
+backend/uploads/
+backend/temp/
+temp/
+*.joblib
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports (large or temporary)
+reports/*.pdf
+reports/*.txt
